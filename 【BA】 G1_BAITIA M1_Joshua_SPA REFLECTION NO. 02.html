@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reflection No. 2 - Joshua N. Pinili</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .prose p { text-align: justify; }
+    </style>
+</head>
+<body class="bg-sky-50 min-h-screen text-slate-900">
+    <div id="app" class="flex flex-col md:flex-row min-h-screen">
+        <nav class="w-full md:w-80 bg-sky-900 text-white p-6 shadow-xl flex flex-col shrink-0">
+            <div class="flex flex-col items-center mb-8 pt-4">
+                <div class="w-32 h-32 rounded-full border-4 border-yellow-400 flex items-center justify-center p-1 bg-sky-900 mb-6">
+                    <div class="w-full h-full rounded-full border-2 border-white flex flex-col items-center justify-center bg-sky-800">
+                        <span class="text-[10px] uppercase tracking-widest text-white/80">Reflection</span>
+                        <span class="text-3xl font-black text-yellow-400">02</span>
+                    </div>
+                </div>
+                <div class="text-center space-y-1 w-full">
+                    <h2 class="text-lg font-bold text-white uppercase">Joshua N. Pinili</h2>
+                    <p class="text-sm text-sky-300 font-medium">114265516</p>
+                    <p class="text-xs text-sky-400 font-semibold uppercase tracking-wider">ITBM - EMI</p>
+                    <div class="mt-4 pt-4 border-t border-sky-700">
+                        <p class="text-xs text-sky-300 font-bold uppercase">Professor Shihmin Lo</p>
+                        <p class="text-[10px] bg-yellow-400 text-sky-900 font-bold px-2 py-0.5 rounded-full inline-block mt-2 uppercase">Bonus Assignment</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="nav-buttons" class="space-y-3 flex-1"></div>
+        </nav>
+
+        <main class="flex-1 p-8 md:p-12 overflow-y-auto">
+            <div class="max-w-3xl mx-auto bg-white p-8 md:p-12 rounded-2xl shadow-sm border border-sky-100">
+                <div class="mb-6 p-4 bg-sky-50 rounded-lg border border-sky-100">
+                    <div class="font-bold text-lg text-sky-900 mb-1">AESKY · 6781</div>
+                    <p class="text-sm font-semibold text-sky-800 mb-2">Power Supply Chain Paradigm Shift in the AI Compute Revolution</p>
+                    <a href="https://lolopodcast.github.io/Data-Center-Server-Rack-BBU/" target="_blank" class="text-xs text-sky-700 font-bold hover:underline break-words">https://lolopodcast.github.io/Data-Center-Server-Rack-BBU/</a>
+                </div>
+
+                <div class="flex items-center justify-between mb-6 pb-4 border-b border-sky-100">
+                    <h2 id="section-title" class="text-3xl font-bold text-sky-900 pr-4"></h2>
+                    <div class="flex items-center gap-6 bg-[#f0f7ff] px-6 py-2.5 rounded-full shadow-sm shrink-0 border border-sky-50">
+                        <button id="play-pause" class="text-[#025c99] hover:opacity-80 transition-opacity"><i data-lucide="play" id="play-icon"></i></button>
+                        <button id="stop" class="text-[#da291c] hover:opacity-80 transition-opacity"><i data-lucide="square"></i></button>
+                    </div>
+                </div>
+                
+                <div class="mb-8 w-full h-72 overflow-hidden rounded-xl border border-sky-100 shadow-sm relative">
+                    <img id="section-image" src="" alt="Section" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1000'">
+                </div>
+
+                <div id="section-body" class="text-justify prose prose-slate prose-lg max-w-none leading-relaxed text-slate-800"></div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        const content = {
+            executive: { 
+                title: "I. Executive Abstract & High-Level Interpretation", 
+                image: "https://images.unsplash.com/photo-1591696206503-294931092446?auto=format&fit=crop&q=80&w=1000", 
+                body: "The interactive module developed by Professor Shihmin Lo explores a critical, often-overlooked bottleneck in the global artificial intelligence boom: the physical power infrastructure. While the broader financial market focuses heavily on GPU semiconductor advancements, the true operational ceiling of an AI data center is dictated by its power stability. The module maps the strategic transformation of AES-KY (6781) and the global AI compute power infrastructure.\n\nAs AI servers demand unprecedented energy to process complex machine learning models, traditional centralized Uninterruptible Power Supply (UPS) systems are no longer sufficient due to massive instantaneous power draws and slow reaction times. The architectural shift dictates a move from centralized grid dependency to highly localized, rack-level autonomy using Battery Backup Units (BBU). This transition ensures that mission-critical, Megawatt-level server operations do not suffer catastrophic data loss during micro-outages." 
+            },
+            critical: { 
+                title: "II. Critical Reaction: The Dialectical Synthesis of Hardware and Software", 
+                image: "https://images.unsplash.com/photo-1639322537228-f710d846310a?auto=format&fit=crop&q=80&w=1000", 
+                body: "The most profound intellectual insight drawn from this module is the realization that the AI revolution is fundamentally an energy revolution. Often, the relationship between rapid digital software expansion (the thesis) and physical hardware limitations (the anti-thesis) is viewed as an inherent conflict. However, analyzing AES-KY’s ecosystem demonstrates that these forces must be synthesized. High-level algorithmic processing must evolve in perfect tandem with physical thermal management, Battery Management Systems (BMS) firmware, and high-voltage direct current (HVDC) stability.\n\nA fascinating dynamic emerges when analyzing market positioning: suppliers transitioning their high-discharge battery expertise from Light Electric Vehicles (LEV) into enterprise-grade data center infrastructure. This illustrates a vital lesson in supply chain agility—true corporate resilience is not about remaining static within a single industry, but leveraging core technological competencies to capture emerging, high-margin sectors." 
+            },
+            empirical: { 
+                title: "III. Key Empirical Learnings", 
+                image: "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?auto=format&fit=crop&q=80&w=1000", 
+                body: "Through the rigorous examination of this infrastructure framework, several high-level technical and strategic competencies have been solidified:\n\nThe Paradigm of Distributed Resilience: Moving power backup directly into the server rack via BBUs drastically minimizes latency in power delivery compared to facility-wide UPS systems.\n\nHigh-Voltage Architecture Transition: The shift from standard 48V low-voltage frameworks to HVDC (400V–800V) architectures is necessary to support the immense power density required by modern AI training clusters.\n\nMargin Compression vs. Strategic Moats: Upgrading BBU specifications necessitates stringent thermal and safety redundancies, which simultaneously create a massive barrier to entry, solidifying long-term supplier dominance." 
+            },
+            conclusion: { 
+                title: "IV. Conclusion: The Invisible Value Chain of Compute Power", 
+                image: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&q=80&w=1000", 
+                body: "Ultimately, the trajectory of AI compute infrastructure reveals that the true arbiters of the digital era are not just the software developers, but the hardware and energy architects. As global cloud service providers (CSPs) rapidly scale their infrastructure, they will continuously seek out supply chain partners capable of delivering integrated power solutions. Future business administration in the tech sector must pivot away from pure software-as-a-service (SaaS) financial models and develop a rigorous understanding of the underlying electro-mechanical supply chains that make those digital services physically possible." 
+            },
+            strategic: { 
+                title: "V. Strategic Application: Academic Integration & Civic Leadership", 
+                image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&q=80&w=1000", 
+                body: "The synthesis of IT infrastructure and business administration requires connecting macro-level hardware shifts to consumer-facing applications. The operational logistics previously observed during engagements with the Zamboanga City Mayor's office and the DCCCO Multipurpose Cooperative underscore the universal need for system resilience. Whether designing a localized data cooperative, mapping a municipal strategy, or managing a global AI supply chain, the principle of distributed backup—moving away from a centralized single point of failure toward localized autonomy—remains a powerful strategic imperative.\n\nOperating within Taiwan’s unmatched hardware manufacturing ecosystem provides a real-time laboratory to observe these technological shifts, deeply informing a professional trajectory positioned at the exact intersection of AI integration, sustainable infrastructure, and resilient business administration." 
+            }
+        };
+
+        const navConfig = [
+            { id: 'executive', label: 'Executive Abstract', icon: 'database' },
+            { id: 'critical', label: 'Critical Reaction', icon: 'brain' },
+            { id: 'empirical', label: 'Empirical Learnings', icon: 'bar-chart-3' },
+            { id: 'conclusion', label: 'Invisible Value Chain', icon: 'zap' },
+            { id: 'strategic', label: 'Strategic Application', icon: 'shield-check' },
+        ];
+
+        let activeSection = 'executive';
+
+        const container = document.getElementById('nav-buttons');
+        
+        function render() {
+            container.innerHTML = '';
+            navConfig.forEach(item => {
+                const btn = document.createElement('button');
+                const isActive = activeSection === item.id;
+                btn.className = `w-full flex items-center gap-4 px-4 py-3 rounded-xl transition-all group border ${isActive ? 'bg-sky-800 border-sky-700' : 'border-transparent hover:bg-sky-800'}`;
+                btn.innerHTML = `<div class="w-10 h-10 rounded-full bg-white flex items-center justify-center p-2 text-sky-900"><i data-lucide="${item.icon}"></i></div><span class="text-sm font-semibold text-sky-200">${item.label}</span>`;
+                btn.onclick = () => { activeSection = item.id; render(); };
+                container.appendChild(btn);
+            });
+
+            document.getElementById('section-title').innerText = content[activeSection].title;
+            document.getElementById('section-image').src = content[activeSection].image;
+            document.getElementById('section-body').innerHTML = content[activeSection].body.split('\n').map(p => `<p class="mb-4">${p}</p>`).join('');
+            window.speechSynthesis.cancel();
+            lucide.createIcons();
+        }
+
+        document.getElementById('play-pause').onclick = () => {
+            if (speechSynthesis.speaking) { speechSynthesis.cancel(); }
+            const u = new SpeechSynthesisUtterance(content[activeSection].body);
+            speechSynthesis.speak(u);
+        };
+
+        document.getElementById('stop').onclick = () => speechSynthesis.cancel();
+        
+        render();
+    </script>
+</body>
+</html>
